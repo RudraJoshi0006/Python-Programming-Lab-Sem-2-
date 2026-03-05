@@ -1,0 +1,16 @@
+string = input("Enter a string: ")
+
+length = len(string)
+vowels = 0
+consonants = 0
+
+for ch in string:
+    if ch.isalpha():
+        if ch.lower() in "aeiou":
+            vowels += 1
+        else:
+            consonants += 1
+
+print("Total length:", length)
+print("Number of vowels:", vowels)
+print("Number of consonants:", consonants)
